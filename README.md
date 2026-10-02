@@ -28,10 +28,10 @@
   <a href="https://www.instagram.com/ocarlosabrantes/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
-  <a href="mailto:henriquezas07@gmail.com">
+  <a href="mailto:ocarlosabrantes@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-333?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/carloshenrique1b2372171/" target="_blank">
+  <a href="https://www.linkedin.com/in/ocarlosabrantes/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
