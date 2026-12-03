@@ -3,7 +3,7 @@
 - :briefcase: Analista de Sistemas/Desenvolvedor
 - :books: Sou um profissional de tecnologia com experiência em desenvolvimento backend, AdvPL, Java, C#, computação em nuvem, AWS e Azure
 - :mortar_board: AWS Certified Cloud Practitioner e Microsoft Certified Azure Fundamentals (AZ-900)
-- :computer: Cursando o 5º semestre de Análise e Desenvolvimento de Sistemas  
+- :computer: Graduado em Análise e Desenvolvimento de Sistemas  
 
 ---
 
