@@ -12,7 +12,7 @@
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/ocarlosabrantes/ocarlosabrantes/main/assets/totvs.png" width="40"/>
+  <img src="https://img.shields.io/badge/TOTVS_Protheus-AdvPL-0C9ED9?style=for-the-badge"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="40"/>
 </p>
 
