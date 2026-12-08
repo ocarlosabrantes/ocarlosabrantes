@@ -32,9 +32,8 @@ Meu diferencial é unir **domínio técnico** e **conhecimento profundo das regr
 ### 🛠️ Tecnologias
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/ocarlosabrantes/ocarlosabrantes/main/assets/totvs.png" height="40" title="TOTVS Protheus / AdvPL"/>
+  <img src="https://img.shields.io/badge/TOTVS_Protheus-AdvPL-0C9ED9?style=for-the-badge"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" title="SQL Server"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" title="C#"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" title="VS Code"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" title="Git"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="40" title="Angular"/>
@@ -59,9 +58,3 @@ Meu diferencial é unir **domínio técnico** e **conhecimento profundo das regr
 - Graduação em Análise e Desenvolvimento de Sistemas
 
 ---
-
-### 📈 GitHub
-
-<p align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ocarlosabrantes&show_icons=true&theme=dark&hide_border=true"/>
-</p>
